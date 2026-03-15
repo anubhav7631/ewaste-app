@@ -1,0 +1,94 @@
+<!-- ===== HEADER ===== -->
+<header>
+  <a routerLink="/" class="logo">Eco<span>Waste</span></a>
+  <nav>
+    <a routerLink="/"         routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Home</a>
+    <a href="#about">About</a>
+    <a routerLink="/login">Login</a>
+    <a routerLink="/register">Register</a>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <h1>Smart E-Waste Management</h1>
+  <p>Dispose your old electronics responsibly. Schedule a pickup and help save the environment.</p>
+  <a routerLink="/register" class="btn">Get Started</a>
+  <a href="#about" class="btn btn-outline">Learn More</a>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <h2>About EcoWaste</h2>
+  <p>
+    EcoWaste is a smart e-waste management platform that helps individuals and businesses
+    dispose of their old electronic devices safely and responsibly. We connect you with
+    certified recyclers and pickup agents to make e-waste disposal easy, fast, and eco-friendly.
+  </p>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="features">
+  <h2>What We Offer</h2>
+  <div class="feature-cards">
+    <div class="card" *ngFor="let f of features">
+      <div class="icon">{{ f.icon }}</div>
+      <h3>{{ f.title }}</h3>
+      <p>{{ f.desc }}</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="how-it-works">
+  <h2>How It Works</h2>
+  <div class="steps">
+    <div class="step" *ngFor="let s of steps">
+      <div class="number">{{ s.number }}</div>
+      <h4>{{ s.title }}</h4>
+      <p>{{ s.desc }}</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-top">
+
+    <div class="footer-col">
+      <h4>EcoWaste</h4>
+      <p>We are dedicated to making e-waste disposal simple, safe, and environmentally responsible for everyone.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a routerLink="/">Home</a>
+      <a href="#about">About</a>
+      <a routerLink="/login">Login</a>
+      <a routerLink="/register">Register</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms &amp; Conditions</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <a href="mailto:support@ecowaste.com">support&#64;ecowaste.com</a>
+      <a href="tel:+911234567890">+91 12345 67890</a>
+      <p>Chennai, Tamil Nadu, India</p>
+      <div class="social-links">
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 EcoWaste. All rights reserved. | Made with ❤️ for a cleaner planet.</p>
+  </div>
+</footer>

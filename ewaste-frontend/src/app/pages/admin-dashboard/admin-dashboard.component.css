@@ -1,0 +1,72 @@
+.dashboard {
+  min-height: 100vh;
+  background-color: #f4f4f4;
+}
+
+.topbar {
+  background-color: #1b5e20;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar h2 {
+  font-size: 22px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 14px;
+}
+
+.role {
+  background-color: #ffcc02;
+  color: #333;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+button {
+  background-color: white;
+  color: #1b5e20;
+  border: none;
+  padding: 7px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #e8f5e9;
+}
+
+.content {
+  padding: 40px;
+}
+
+.content h3 {
+  font-size: 22px;
+  color: #1b5e20;
+  margin-bottom: 10px;
+}
+.change-pwd-btn {
+  background-color: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 6px 14px;
+  border-radius: 5px;
+  font-size: 13px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.change-pwd-btn:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}

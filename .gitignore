@@ -1,0 +1,9 @@
+# Backend
+ewaste-backend/target/
+ewaste-backend/.idea/
+ewaste-backend/*.iml
+
+# Frontend
+ewaste-frontend/node_modules/
+ewaste-frontend/dist/
+ewaste-frontend/.angular/
